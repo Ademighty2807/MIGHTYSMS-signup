@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIGHTYSMS - Sign Up</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="https://ademighty2807.github.io/SMSVERIFY/" class="logo">MIGHTYSMS</a>
+      <div class="nav-links">
+        <a href="https://ademighty2807.github.io/MIGHTYSMS-login/">LOGIN</a>
+        <a href="https://ademighty2807.github.io/MIGHTYSMS-signup/">REGISTER</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="signup-container">
+      <div class="signup-form-card">
+        <h2>MIGHTYSMS</h2>
+        <h3>Create Account</h3>
+        <form>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required aria-label="Full Name">
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Email" required aria-label="Email Address">
+
+          <label for="password">Password</label>
+          <div class="password-wrapper">
+            <input type="password" id="password" name="password" placeholder="Password" required aria-label="Password">
+            <button type="button" class="togglePassword" aria-label="Toggle password visibility">👁</button>
+          </div>
+
+          <label for="confirm-password">Confirm Password</label>
+          <div class="password-wrapper">
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm Password" required aria-label="Confirm Password">
+            <button type="button" class="togglePassword" aria-label="Toggle password visibility">👁</button>
+          </div>
+
+          <div class="terms-container">
+            <input type="checkbox" id="terms-checkbox" required>
+            <label for="terms-checkbox">
+              I have read and accept <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.
+            </label>
+          </div>
+
+          <button type="submit" class="signup-button">REGISTER</button>
+          <a href="https://ademighty2807.github.io/MIGHTYSMS-login/" class="login-button">Already had an account?</a>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 MIGHTYSMS
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
