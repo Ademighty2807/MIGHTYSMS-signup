@@ -1,0 +1,212 @@
+/* RESET */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  background: #f9fafb;
+  color: #111;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* HEADER */
+header {
+  background: #22c55e;
+  padding: 1rem 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+.nav-links a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+.nav-links a:hover,
+.nav-links a:focus {
+  text-decoration: underline;
+}
+
+/* MAIN */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6rem 1rem 2rem; /* offset for sticky header */
+}
+
+.signup-form-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+}
+
+.signup-form-card h2 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #22c55e;
+}
+
+.signup-form-card h3 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+form input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+form input:focus {
+  border-color: #22c55e;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.3);
+}
+
+.password-wrapper {
+  position: relative;
+}
+.password-wrapper input {
+  padding-right: 2.5rem;
+}
+.password-wrapper button {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #555;
+}
+
+.signup-button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.login-button {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 0.75rem;
+  background: #fff;
+  text-decoration: none;
+  color: #111;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.signup-button:hover,
+.signup-button:focus {
+  background: #333;
+}
+
+.terms-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: sans-serif;
+    color: #333;
+  }
+  
+  /* Hide the default checkbox */
+  #terms-checkbox {
+    display: none;
+  }
+  
+  /* Style the custom checkbox and checkmark */
+  #terms-checkbox + label {
+    position: relative;
+    cursor: pointer;
+    padding-left: 25px; /* Space for the custom checkbox */
+  }
+  
+  /* The custom checkbox itself */
+  #terms-checkbox + label::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    border: 1.5px solid #28a745; /* Green border color */
+    border-radius: 50%; /* Makes it circular like a radio button */
+    background-color: transparent;
+  }
+  
+  /* The checkmark inside the custom checkbox */
+  #terms-checkbox:checked + label::after {
+    content: '✓';
+    position: absolute;
+    left: 3px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #28a745; /* Green checkmark color */
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  /* Style the links */
+  .terms-container a {
+    color: #007bff; /* Blue link color */
+    text-decoration: underline;
+  }
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #f3f4f6;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+  .signup-form-card {
+    padding: 1.5rem;
+  }
+}
